@@ -1,4 +1,10 @@
-If you are willing to step outside the GUI and edit Callout Manager's `data.json` file (located under `(vault path)/.obsidian/plugins/callout-manager/`), callouts can be customized in ways:
+If you are willing to edit Callout Manager's `data.json` file directly, callouts can be customized in ways that are not possible through the Callout Manager settings GUI.
+
+> ℹ️ **Note:**  
+> If a callout is manually customized, it will no longer be editable through the GUI.  
+> This is to ensure that any advanced settings or changes will not be accidentally lost.
+
+For a small example of how this may be used, you can make a `see` callout that closes its eye under dark mode:
 
 ```diff
    {
@@ -6,7 +12,7 @@ If you are willing to step outside the GUI and edit Callout Manager's `data.json
      "callouts": {
 #      "custom": ...
        "settings": {
-+        "your-callout": [
++        "see": [
 +          {
 +            "changes": {
 +              "icon": "lucide-eye",
