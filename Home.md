@@ -1,1 +1,4 @@
-Welcome to the obsidian-callout-manager wiki!
+This wiki contains documentation for the latest release of Callout Manager.
+
+- [[Advanced Callout Customization]]
+  Conditional callout settings.
